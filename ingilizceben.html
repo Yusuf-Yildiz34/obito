@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bitcount+Prop+Double+Ink:wght@100..900&family=Chicle&family=Martian+Mono:wght@100..800&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Pathway+Gothic+One&family=Roboto+Slab:wght@100..900&family=Sigmar+One&display=swap" rel="stylesheet">
+
+<head>
+    <title>Who is Yusuf Yıldız?</title>
+
+    <style>
+
+        body{
+            margin:0;
+            padding:0;
+            background-image: linear-gradient(to bottom, rgb(0, 0, 1), rgb(0, 0, 1)), url(yusuf2.jpg);
+            background-repeat: no-repeat;
+            background-size: cover;
+            text-align: center;
+        }
+        #arkaplan {
+            width: 100%;
+            position: relative;
+            background-size: cover;
+            background-position: center 30%;
+            min-height: 100vh;
+            height: auto;
+            background-repeat: no-repeat;
+            padding:0px;
+            margin:0px;
+            vertical-align: bottom;
+        }
+        #arkaplan::before {
+            content: "";
+            background-image: url(yusufy.jpg);
+            background-size: cover;
+            background-position: center 38%;
+            background-repeat: no-repeat;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            opacity: 0.1;
+            z-index: -1;
+            height: 100vh;
+            opacity: var(--saydamlik, 0.05);
+        }
+        #yusuffoto1 {
+            width: 100%;
+            position: relative;
+            left: 0;
+            top: 0;
+            margin:0;
+            padding:0;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            aspect-ratio: 16 / 5;
+        }
+        #butonlar{
+            position: absolute;
+            top: 3%;
+            right: 3%;
+            gap: 10px;
+            z-index: 165;
+            display:flex;
+        }
+        #yazar{
+            border:none;
+            border-radius: 18px;
+            height: 36px;
+            width: 180px;
+            background-color: rgb(178, 34, 34);
+            color: rgb(255, 255, 255);
+        }
+        #lang{
+            border:none;
+            border-radius: 18px;
+            height: 36px;
+            width: 180px;
+            text-align: center;
+            background-color: rgb(178, 34, 34);
+            color:rgb(255, 255, 255);
+        }
+        #lang:hover{
+            cursor:pointer;  
+            background-color:rgb(220, 20, 60);                        
+        }
+        #yazar:hover{
+            cursor:pointer;
+            background-color:rgb(220, 20, 60);
+        }    
+        #other:hover{
+            cursor:pointer;
+            background-color:rgb(220, 20, 60);
+        }
+        #other{
+            color:rgb(255, 255, 255);
+            border:none;
+            border-radius: 18px;
+            height: 36px;
+            width: 180px;
+            background-color: rgb(178, 34, 34);
+        }
+        #infolar{
+            bottom: 15%;
+            left: 12%;
+            line-height: 17px;
+            font-size: 14px;
+            color: white;
+            font-family: Merriweather, serif;
+            position: absolute;
+            text-align: left;
+        }
+        #logo{
+            display: flex;
+            height: 360px;
+            width: 360px;
+            position: absolute;
+            top: -133px;
+            left: 25px;
+        }
+        #ad{
+            font-size: 60px;
+            color: white;
+            font-weight: bold;
+            font-family: Merriweather, serif;
+            padding:0px;
+            margin:0px;
+        }
+        #girisyazisi{
+            font-family: 'Martian Mono', monospace;
+            text-align: justify;
+            font-size: 13px;
+            margin-right:11px;
+            margin-left:11px;
+            line-height:18px;
+        }
+        #hakkimdaalan{
+            width: 100%;
+            height: auto;
+            color: white;
+        }
+        #hakkimda{
+            font-size: 40px;
+            padding-top: 20px;
+            text-align: center;
+            margin-top:0;
+        }
+        #girisyazisi2, #girisyazisi3, #girisyazisi4, #girisyazisi5{
+            font-family: 'Martian Mono', monospace;
+            text-align: justify;
+            font-size: 13px;
+            margin-right:11px;
+            margin-left:11px;
+            line-height:18px;
+            margin-top:15px;
+        }
+        #telefon, #konum, #mail{
+            height:20px;
+            width:20px;
+            z-index: 900;
+        }
+        #ekraninfolar{
+            width: 350px;
+            height: 200px;
+            position:absolute;
+            top:32%;
+            left:20%;
+        }
+        .semboller{
+            display: flex;
+            line-height: 14%;
+            flex-direction: column;
+            gap:8px;
+        }
+        #arkaplan2{
+            width: 100%;
+            height: auto;
+            display: block;
+            object-position: center 20%;
+        }
+    </style>
+</head>
+
+<body>
+
+<div id="yusuffoto1">
+    <img id="arkaplan2" src="yusuf4.jpg">
+    <img id="logo" src="ANIMEWIKI-Photoroom.png">
+
+    <div id="ekraninfolar">
+
+        <p id="ad">Yusuf Yıldız</p>
+
+        <div id="infolar">
+            <p id="numara">0552 386 9466</p>
+            <p id="email">yyyusufyildiz3@gmail.com</p>
+            <p id ="adres">Istanbul, Türkiye</p>
+        </div>
+
+        <div class="semboller">
+            <img id="telefon" src="smartphone.png">
+            <img id="mail" src="letter.png">
+            <img id="konum" src="location.png">
+        </div>
+
+    </div>
+</div>
+
+<div id="butonlar">
+    <button id="yazar">About the Author</button>
+
+    <select id="lang">
+        <option value="tr">English</option>
+        <option value="en">Türkçe</option>
+        
+    </select>
+
+    <button id="other">Other Articles</button>
+</div>
+
+<div id="hakkimdaalan">
+<div id="arkaplan">
+
+<h1 id="hakkimda" style="font-family: Merriweather, serif;">ABOUT ME</h1>
+
+<p id="girisyazisi">
+Hello, I’m Yusuf Yıldız. I was born in 2006 in Istanbul/Pendik.
+I completed my primary, middle, and high school education in Istanbul/Tuzla.
+After studying Industrial Engineering for one year at Istanbul Aydın University,
+I transferred to Bolu Abant İzzet Baysal University and I am currently studying
+Computer Engineering. I have two older brothers, one who also studied in Bolu
+and the other in Sakarya. Both are currently working as mechanical engineers
+in a private company. One of my first self-development projects was creating
+this website, and I am also working on a team-based game project.
+</p>
+
+<p id="girisyazisi2">
+In my free time, I enjoy playing League of Legends, watching anime,
+and watching videos on YouTube. In the future, I want to become a mobile developer
+and improve myself in software. I currently live in a semi-private dorm in Bolu.
+Before that, I lived with my retired father and homemaker mother. On this website,
+I plan to share my interest in anime, discussions, and similar topics.
+</p>
+
+<p id="girisyazisi3">
+One of my earliest dreams was bodybuilding, but I couldn’t pursue it professionally.
+Considering the health and financial challenges, it’s a risky path. Another dream was teaching, 
+but due to job scarcity and salary concerns in Turkey, I stepped back from that idea.
+The list of dreams goes on, but for similar reasons, I also didn't fully consider
+nutrition or physiotherapy as long-term careers. Eventually, I chose the field that
+was both suitable and realistic: software, which aligns well with the demands of our era.
+</p>
+
+<p id="girisyazisi4">
+When I was told that a website was needed and there was one week to make it,
+I started immediately. Because if I take responsibility for something,
+I want to accomplish it at least to a level that satisfies me. I am confident in myself.
+Even though this wasn’t among my top five dream professions, I believe I can succeed.
+Everyone has different talents, but sometimes dedication is more important than talent.
+I always try to do my best. I want to eliminate excuses and simply do my job properly.
+This career truly begins with this website, and with every responsibility I take,
+I hope to prove my potential and knowledge.
+</p>
+
+<p id="girisyazisi5">
+I especially want to thank the GDG Bolu community, who supported me
+even before I started this journey, and everyone who gave me this opportunity.
+Though it may seem like a small step, I sincerely thank Yiğit Arslan
+for giving me this responsibility. I hope I can make the most of this opportunity,
+be part of larger and more impactful projects in the future,
+and offer opportunities to younger people—just as Yiğit did for me.
+This is my closest dream. In a way, I would also be fulfilling
+my dream of becoming a teacher.
+</p>
+
+</div>
+</div>
+
+<script>
+const foto = document.getElementById("arkaplan");
+window.addEventListener("scroll", function(){
+    let realinis = 590;
+    let inis = window.scrollY;
+    let parlaklık =(inis / realinis) + 0.05;
+    if( parlaklık > 0.30){
+        parlaklık = 0.30;
+    }
+    foto.style.setProperty('--saydamlik', parlaklık);
+});
+
+document.getElementById("yazar").onclick = function(){
+    window.open("ben.html", "_blank");
+};
+document.getElementById("other").onclick= function(){
+    window.open("ilkgiriş.html", "_blank");
+}
+document.getElementById("lang").addEventListener("change", function(){
+                       let selectedValue = this.value;
+
+                       if(selectedValue === "tr"){
+                  window.location.href = "ben.html";
+                       }
+                       });
+                       
+</script>
+
+</body>
+
+</html>

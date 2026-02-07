@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+
+<html lang="tr">
+
+        <meta charset="UTF-8">
+
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Bitcount+Prop+Double+Ink:wght@100..900&family=Chicle&family=Martian+Mono:wght@100..800&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Pathway+Gothic+One&family=Roboto+Slab:wght@100..900&family=Sigmar+One&display=swap" rel="stylesheet">
+
+       
+
+        <head>
+
+                <title>Yusuf Yıldız kimdir?</title>
+
+                <style>
+
+                        body{
+
+                                margin:0;
+
+                                padding:0;
+
+                                background-image: linear-gradient(to bottom, rgb(0, 0, 1), rgb(0, 0, 1)), url(yusuf2.jpg);
+
+                                background-repeat: no-repeat;
+
+                                background-size: cover;
+
+                                text-align: center;
+
+
+
+                        }
+
+                        #arkaplan {
+
+                                width: 100%;
+
+                                position: relative;
+
+                                background-size: cover;
+
+                                background-position: center 30%;
+
+                                min-height: 100vh;
+
+                                height: auto;
+
+                                background-repeat: no-repeat;
+
+                                padding:0px;
+
+                                margin:0px;
+
+                                vertical-align: bottom;
+
+                               
+
+
+
+                        }
+
+                        #arkaplan::before {
+
+                                content: "";
+
+                                background-image: url(yusufy.jpg);
+
+                                background-size: cover;
+
+                                background-position: center 38%;
+
+                                background-repeat: no-repeat;
+
+                                position: fixed;
+
+                                top: 0;
+
+                                left: 0;
+
+                                width: 100%;
+
+                                opacity: 0.1;
+
+                                z-index: -1;
+
+                                height: 100vh;
+
+                                opacity: var(--saydamlik, 0.05);
+
+                        }
+
+                       
+
+                        #yusuffoto1 {
+
+                                width: 100%;
+
+                                position: relative;
+
+                                left: 0;
+
+                                top: 0;
+
+                                margin:0;
+
+                                padding:0;
+
+                                overflow: hidden;
+
+                                display: flex;
+
+                             
+
+                                justify-content: center;
+
+                                align-items: center;
+
+                                aspect-ratio: 16 / 5;
+
+                        }  
+
+                        #butonlar{
+
+                                   position: absolute;
+
+                                   top: 3%;
+
+                                   right: 3%;
+
+                                   gap: 10px;
+
+                                   z-index: 165;
+
+                                  display:flex;
+
+                                   
+
+                            }
+
+                             #yazar{
+
+                           
+
+                                   border:none;
+
+                                   border-radius: 18px;
+
+                                   height: 36px;
+
+                                   width: 180px;
+
+                                  background-color: rgb(178, 34, 34);
+
+                                  color: rgb(255, 255, 255);
+
+                                   
+
+                            }
+
+                            #lang{
+
+                                   
+
+                                   border:none;
+
+                                   border-radius: 18px;
+
+                                   height: 36px;
+
+                                   width: 180px;
+
+                                   text-align: center;
+
+                                   background-color: rgb(178, 34, 34);
+
+                                   color:rgb(255, 255, 255);
+
+                            }
+
+                            #lang:hover{
+
+                                   cursor:pointer;  
+
+                                   background-color:rgb(220, 20, 60);                        
+
+                            }
+
+                              #yazar:hover{
+
+                                   cursor:pointer;
+
+                                   background-color:rgb(220, 20, 60);
+
+                            }    
+
+                            #other:hover{
+
+                                   cursor:pointer;
+
+                                   background-color:rgb(220, 20, 60);
+
+                            }
+
+                            #other{
+
+                                   color:rgb(255, 255, 255);
+
+                                   border:none;
+
+                                   border-radius: 18px;
+
+                                   height: 36px;
+
+                                   width: 180px;
+
+                                   background-color: rgb(178, 34, 34);
+
+                            }
+
+                            #infolar{
+
+                                
+
+                                bottom: 15%;
+                                left: 12%;
+                                line-height: 17px;
+                                font-size: 14px;
+                                color: white;
+                                font-family: Merriweather, serif;
+                                position: absolute;
+                                text-align: left;
+                                
+                                
+
+
+                             }
+
+                             #logo{
+
+                                 display: flex;
+
+                                   height: 360px;
+
+                                   width: 360px;
+
+                                   position: absolute;
+
+                                    top: -133px;
+
+                                   left: 25px;
+
+                            }
+
+                            #ad{
+
+
+                                          font-size: 60px;
+
+                                          color: white;
+
+                                          font-weight: bold;
+
+                                          font-family: Merriweather, serif;
+
+                                          padding:0px;
+                                          
+                                          margin:0px;
+
+                                 }
+
+                                 #girisyazisi{
+
+                                        font-family: 'Martian Mono', monospace;
+
+                                        text-align: justify;
+
+                                        font-size: 13px;
+
+                                        margin-right:11px;
+
+                                        margin-left:11px;
+
+                                        line-height:18px;
+
+                                 }
+
+                                 #hakkimdaalan{
+
+                                        width: 100%;
+
+                                        height: auto;
+
+                                        color: white;
+
+                                     
+
+                                 }
+
+                                        #hakkimda{
+
+                                                font-size: 40px;
+
+                                                padding-top: 20px;
+
+                                                text-align: center;
+
+                                                margin-top:0;
+
+                                               
+
+                                        }
+
+                                        #girisyazisi2{
+
+                                                font-family: 'Martian Mono', monospace;
+
+                                                text-align: justify;
+
+                                                font-size: 13px;
+
+                                                margin-right:11px;
+
+                                                margin-left:11px;
+
+                                                line-height:18px;
+
+                                                margin-top:15px;
+
+                                        }
+
+                                        #girisyazisi3{
+
+                                                font-family: 'Martian Mono', monospace;
+
+                                                text-align: justify;
+
+                                                font-size: 13px;
+
+                                                margin-right:11px;
+
+                                                margin-left:11px;
+
+                                                line-height:18px;
+
+                                                margin-top:15px;
+
+                                        }
+
+                                        #girisyazisi4{
+
+                                                font-family: 'Martian Mono', monospace;
+
+                                                text-align: justify;
+
+                                                font-size: 13px;
+
+                                                margin-right:11px;
+
+                                                margin-left:11px;
+
+                                                line-height:18px;
+
+                                                margin-top:15px;
+
+                                        }
+
+                                        #telefon{
+
+                                      
+
+                                                height:20px;
+
+                                                width:20px;
+
+                                     
+
+
+                                                z-index: 900;
+
+                                        }
+
+                                        #konum{
+
+                                                height:20px;
+                                                width:20px;
+                                                z-index: 900;
+                                                color:white;
+                                                top: 25%;
+                                        }
+
+                                        #mail{
+
+                                             
+
+                                                height:20px;
+
+                                                width:20px;
+
+
+                                                z-index: 900;
+
+                                       
+
+                                        }
+
+                                        #girisyazisi5{
+
+                                                font-family: 'Martian Mono', monospace;
+
+                                                text-align: justify;
+
+                                                font-size: 13px;
+
+                                                margin-right:11px;
+
+                                                margin-left:11px;
+
+                                                line-height:18px;
+
+                                                margin-top:15px;
+
+                                        }
+                                        #ekraninfolar{
+                                                width: 350px;
+                                                height: 200px;
+                                                position:absolute;
+                                                top:32%;
+                                                left:20%;
+                                                
+                                        }
+                                        .semboller{
+                                                display: flex;
+                                                line-height: 14%;
+                                                flex-direction: column;
+                                                gap:8px;
+                                                
+                                                 
+                                               
+
+                                              
+                                                
+
+
+                                        }
+                                        #arkaplan2{
+                                        width: 100%;
+                                        height: auto;
+                                        display: block;
+                                        object-position: center 20%;
+
+                                        }
+
+                                       
+                </style>
+
+
+
+        </head>
+
+        <body>
+
+           
+
+                <div id="yusuffoto1">
+                        <img id="arkaplan2" src="yusuf4.jpg">
+
+                 <img id="logo" src="ANIMEWIKI-Photoroom.png">
+
+                 <div id="ekraninfolar">
+
+                 <p id="ad">Yusuf Yıldız</p>
+
+                 
+
+                 <div id="infolar">
+                        <p id="numara">0552 386 9466</p>
+                        <p id="email">yyyusufyildiz3@gmail.com</p>
+                        <p id ="adres">İstanbul, Türkiye</p>
+
+                 </div>
+
+                 <div class="semboller">
+
+                        <img id="telefon" src="smartphone.png">
+
+                        <img id="mail" src="letter.png">
+
+                        <img id="konum" src="location.png">
+
+                 </div>
+
+                 </div>
+                 </div>
+
+                 <div id="butonlar">
+
+                            <button id = "yazar">
+
+                            Yazar hakkında
+
+                     </button>
+
+                     <select id = "lang">
+                             <option value = "tr">Türkçe</option>
+                             <option value = "en">English</option>                   
+                             </select>
+
+                             <button id="other">
+
+                            Diğer yazılar
+
+                     </button>
+
+                </div>  
+
+                   
+
+                </div>
+
+                <div id ="hakkimdaalan">
+
+                          <div id="arkaplan">
+
+                       
+
+               
+
+                <h1 id="hakkimda" style="font-family: Merriweather, serif;">HAKKIMDA</h1>
+
+                <p id="girisyazisi">
+
+                        Merhaba, ben Yusuf Yıldız. 2006 yılında İstanbul/Pendik'te dünyaya geldim.
+
+                        İlkokul, ortaokul ve lise eğitimini İstanbul/Tuzla'da tamamladım. 1 yıl
+
+                        İstanbul Aydın Üniversitesinde Endüstri Mühendisliği okuduktan sonra
+
+                        yatay geçiş hakkımı kullanarak Bolu Abanat İzzet Baysal Üniversitesine
+
+                        geçiş yaptım ve şuanda aktif olarak Bilgisayar Mühendisliği bölümünde
+
+                        eğitimime devam etmekteyim. Biri benim gibi Bolu'da diğeri Sakarya'da
+
+                        okumuş iki abim var. İkiside şuanda özel bir şirkette makine mühendisi olarak
+
+                        çalışmakta. Kendimi geliştirme alanında yaptığım ilk projelerden birisi bu siteyi
+
+                        yapmak ve şuanda devam eden ekipçe bir oyun projemiz var.
+
+                </p>
+
+                <p id="girisyazisi2">
+
+                        Boş zamanlarımda
+
+                        league of legends oynamaktan, anime izlemekten ve youtube üzerinden video izlemekten
+
+                        hoşlanırım. İleride bir mobile geliştirici olmak ve yazılım alanında kendimi geliştirmek
+
+                        istiyorum. Şuanda Bolu'da yarı özel bir yurtta yaşıyorum. Öncesinde esnaf emeklisi babamla ve ev hanımı annem ile beraber
+
+                        yaşıyordum.  bu sitemde ise kendimce animeye karşı olan ilgimden, direkt animelerin kendilerinden
+
+                        ve anime içi tartışmalar ve diğer benzeri olgulardan bahsetmeyi planlıyorum.
+
+                </p>
+
+                <p id="girisyazisi3">
+
+                        Mesleki bağlamda hayallerim ve isteklerim arasında aslında birinci sırada vücut geliştirme oldu. Ama kendimi bu alanda
+
+                        profesyonel biçimde geliştiremezdim. Bunun sağlıksal ve mali açıdan getireceği sorunlar göz önünde bulundurulduğunda
+
+                        bu alanda ilerlemek çok tehlikeli bir kumardan ötesi değil. Diğer bir hayalim ise vücut geliştirmeden sonra öğretmenlikti.
+
+                        Fakat öğretmenlikten hem ülkemiz şartlarında geçinmek ve atanamamak gibi sebeepler neticesinde çekindim. Aslında bu liste uzayıp gider
+
+                        ama öğretmenlik maddesindeki sebepler gibi sebepler ile diyetisyenlik ve fizyoterapi alanında da hiç ilerlemeyi büyük ölçekli düşünemedim.
+
+                        Sonrasında istemediğim şeyler arasında en iyi yapabileceğim şeyi seçmek bana kaldı. Çağımızın getirdikleri ile beraber hem beni kendine en çok çeken
+
+                        şey ve en mantıklı olan yazılım oldu.
+
+                </p>
+
+                <p id="girisyazisi4">
+
+                        Bana bir site yapılması gerekiyor ve bir hafta var dendiğinde işe hızlıca  koyuldum. Çünkü kafamda şu kodlu benim. Bir konuda sorumluluk aldıysam
+
+                        onu <b>en az </b> kendimi tatmin edicek seviyede bu işi başarmalıyım. Zaten bu yüzden kendimden şüphem yokki olmak istediğim ilk beş meslek arasında
+
+                        bile olmamasına rağmen kendime güveniyorum ve bu işi elimden geldiğince iyi yapmaya çalışacağım. Herkesin yetenekleri ve becerikleri farklıdır. Fakat
+
+                        çok çalışma ile istenilen seviyeye gelmek becerilerin ötesindedir bazen. Elimden gelenin en iyisini hep yapmaya çalışacağım. Bahaneleri yok etmek ve
+
+                        sadece işimi düzgünce yapmak istiyorum. Bu kariyer bu site ile gerçek anlamda başlayacak ve alabildiğim sorumluluklar ile blgimi ve potansiyelimi kanıtlayıp
+
+                        kendi çizdiğim yolda ilerleyeceğim.
+
+                </p>
+
+                <p id="girisyazisi5">
+
+                        Özellikle bu yolda ilerlerken daha başlamadan bile yanımda olan GDG Bolu topluluğuna ve bana bu fırsatı veren herkese teşekkür ederim.
+
+                        Küçük bir adım olsada bu sorumluluğu bana veren Yiğit Arslan'a teşekkürlerimi takdim ediyorum. Umarım bu fırsatı en iyi şekilde değerlendirir ve
+
+                        gelecek yıllarda daha kapsamlı ve geliştirici işlerde yer alabilir ve küçüklerime aynı Yiğit'in bana yaptığı gibi fırsatlar sunabilirim. En yakın hayalim
+
+                        ve isteğim budur. Hem birazda olsa öğretmenlik hayalimi de burada bu şekilde gerçekleştirmiş olurum. Teşekkürler.
+
+                </p>
+
+              </div>
+
+                 </div>
+
+                 <script>
+
+                        const foto = document.getElementById("arkaplan");
+
+                       window.addEventListener("scroll", function(){
+
+                                let realinis = 590;
+
+                               let inis = window.scrollY;
+
+                               let parlaklık =(inis / realinis) + 0.05;
+
+                               if( parlaklık > 0.30){
+
+                                        parlaklık = 0.30;
+
+                               }
+
+                               foto.style.setProperty('--saydamlik', parlaklık);
+
+                          });
+
+
+
+                          document.getElementById("yazar").onclick = function(){
+
+                              window.open("ben.html", "_blank");
+
+                          };
+                           document.getElementById("other").onclick= function(){
+                          window.open("ilkgiriş.html", "_blank");
+                            }
+                            document.getElementById("lang").addEventListener("change", function(){
+                       let selectedValue = this.value;
+
+                       if(selectedValue === "en"){
+                  window.location.href = "ingilizceben.html";
+                       }
+                });
+                 </script>
+
+               
+
+
+
+
+
+
+
+        </body>
+
+</html>

@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html>
+       <head>
+              <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bitcount+Prop+Double+Ink:wght@100..900&family=Chicle&family=Roboto+Slab:wght@100..900&family=Sigmar+One&display=swap" rel="stylesheet">
+              <title>obitoVSkakashi</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bitcount+Prop+Double+Ink:wght@100..900&family=Chicle&family=Martian+Mono:wght@100..800&family=Roboto+Slab:wght@100..900&family=Sigmar+One&display=swap" rel="stylesheet">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bitcount+Prop+Double+Ink:wght@100..900&family=Chicle&family=Martian+Mono:wght@100..800&family=Pathway+Gothic+One&family=Roboto+Slab:wght@100..900&family=Sigmar+One&display=swap" rel="stylesheet">
+                  <meta charset="UTF-8">
+                  <style>
+                        body {
+                              
+                               counter-reset:  h2counter;
+                               background-size: 110%;
+                               background-position: 50% 50%;
+                               background-attachment: fixed;    
+                               background-repeat: no-repeat;
+                               background-size: cover;
+                               z-index: 1;
+                               background-color: black;
+                               margin: 0px;
+                               padding: 0px;
+
+                               
+                              
+
+                               
+
+                        }
+                        #ozelarkaplan{
+                        
+                     background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),  url("obitokakashi.jpg")  ;
+                     position: fixed; 
+                      left: 0;
+                      width: 100%;
+                      height: 100vh;
+                 background-size: cover; 
+                      background-position: center;
+                     z-index: -1; 
+                      opacity: 0.3;
+       
+                     }
+                        .ilkdiv{
+
+                                   
+                                   margin-bottom: 30px;
+                            }
+                        p{
+                            color: white;
+                            font-size: 16px;
+                            }
+                     .giriş{
+                            margin-bottom: 3px;   
+                            font-family: 'Martian Mono', monospace;
+                            font-size: 12px;
+                     }
+                        .başlik{
+                                   text-align: center;
+                                   color: rgb(255, 255, 255);
+                                   margin-top:3px;
+                                   margin-bottom:3px;
+                                   font-family: 'Roboto Slab', sigmar one;
+                           }
+                           h2{
+                                   color: rgb(255, 255, 255);
+                                   counter-increment: h2counter;
+                                   counter-reset: h4counter; 
+                                   font-family: 'Martian Mono', monospace;
+
+                                
+                           }
+                           .ilkbaslik{
+                                   margin-top:22px;
+                                   margin-bottom:8px;
+                                 
+                           }
+                        
+                           .ikincibaslik{
+                                   margin-top:5px;
+                                   margin-bottom:2px;
+                               
+                                   
+                                   
+                           }
+                           .ucuncudiv{
+                                   margin-top:50px;
+                                   
+                                   
+                           }
+                           .ucuncu{
+                                
+                                   margin-bottom:50px;
+                                   display: block;
+                                   margin-top:40px;
+                            
+                                 
+                           }
+                           .ikincidiv{
+                                   
+                                   margin-top: 30px;
+                               
+                                   
+                            }
+                           .dorduncu{
+                                   margin-top:12px;
+                                   display: block;
+                                   margin-bottom: 10px;
+                                   
+                                   
+                               }
+                          
+                           h2::before{
+                                   content: counter(h2counter) ".";
+                                   font-weight: bold;
+                                   color: white;
+                                  
+                                   
+                                                 }
+                           h4{
+                                     color: white;
+                                    counter-increment: h4counter;
+                                    margin-bottom: 4px;
+                                    
+                             
+                                    
+                                   }
+                                      
+                           h4::before {
+                             content: counter(h2counter) "." counter(h4counter) "";
+                             font-weight: bold;
+                             color: white;
+                             
+                                          }
+
+                             h4.q {
+                                   color: rgb(255, 255, 255);
+                                   display: inline-block;
+                                   margin-top: 1px;
+                                   
+                                   }
+                            .birincih4 {
+                                   margin-top: 4px;
+                                   margin-bottom: 4px;
+                                 
+                                   }
+
+                                   .üçüncüdiv {
+                                   margin-top: 2px;
+                                  
+                            }
+                            .anavealtbasliklardivi {
+                                  margin-top:3px;
+                            }
+                            .icerikdivi{
+                                                 margin-top: 10px;
+                                                 padding-left:8px;
+                                                 
+                            }
+                            .enust{
+                                   border-style: solid;
+                                   width: 100%;
+                                   left:0px;
+                                   top:0px;
+                                   border-color: white;
+                                   height:auto;
+                                   border-width: 0px;
+                                   overflow: hidden;
+                                   position: relative;
+                              
+                            }
+                            #butonlar{
+                                   position: absolute;
+                                   top: 1%;
+                                   right: 3%;
+                                   gap: 10px;
+                                   z-index: 165;
+                                   display:flex;
+                                  
+                                   
+                            }
+                            #obitokakashi{
+                                   position: relative;
+                                   top: 0px;
+                                   right: 0px;
+                                   width: 100%;
+                                   height: auto;
+                                   display : block;
+                                   object-fit: cover;
+                                   object-position: center;
+                                    
+
+                                   
+                            }
+                            
+                            #yazar{
+                           
+                                   border:none;
+                                   border-radius: 18px;
+                                   height: 36px;
+                                   width: 180px;
+                                  background-color: rgb(178, 34, 34);
+                                  color: rgb(255, 255, 255);
+                                   
+                            }
+                            #logo{
+                                 
+                                   height: 360px;
+                                   width: 360px;
+                                   position: absolute;
+                                    top: -138px;
+                                   left: 15px;
+                            }
+                            #lang{
+                                   
+                                   border:none;
+                                   border-radius: 18px;
+                                   height: 36px;
+                                   width: 180px;
+                                   text-align: center;
+                                   background-color: rgb(178, 34, 34);
+                                   color:rgb(255, 255, 255);
+                            
+                                   
+
+                            
+                            }
+                            #lang:hover{
+                                   cursor:pointer;   
+                                   background-color:rgb(220, 20, 60);                         
+                            }
+                            
+                              #yazar:hover{
+                                   cursor:pointer;
+                                   background-color:rgb(220, 20, 60);
+
+
+                            }    
+                            #other:hover{
+                                   cursor:pointer;
+                                   background-color:rgb(220, 20, 60);
+                            }
+                            #other{
+                                  
+                                   color:rgb(255, 255, 255);
+                                   border:none;
+                                   border-radius: 18px;
+                                   height: 36px;
+                                   width: 180px;
+                                   background-color: rgb(178, 34, 34);
+                                   
+                            }
+                             #gozefektdivi{
+                                   position:absolute;
+                                   z-index: 3;
+                                   left: 24%;
+                                   top: 4%;
+                                   border: none;
+                                   height: 120px;
+                                   width: 120px;
+                                 
+
+                            }
+                     
+
+
+
+                                   
+                            
+                        
+                  </style>
+        
+       </head>       
+      
+      
+       <body>
+
+              <div id="ozelarkaplan">
+                           
+              </div>
+              <div class = "enust">
+                     <div id="butonlar">
+                            <button id = "yazar"> 
+                            Yazar hakkında 
+                     </button>
+                     <select id = "lang">
+                             <option value = "tr">Türkçe</option>
+                             <option value = "en">English</option>                       
+                             </select>
+                             <button id="other">
+                            Diğer yazılar
+                     </button>
+
+                     </div>
+                    <div class="resimdivi">
+                      <img id ="obitokakashi" src="obitoandkakashi3.jpg">
+                     
+                      <img id="logo" src="ANIMEWIKI-Photoroom.png">
+                     
+                    
+
+              </div>
+             
+
+             
+<div class = "icerikdivi">
+                     
+              <h1 class= "başlik">
+                     OBITO NEDEN ÜSTAT, KAKASHI NEDEN PATLAK
+
+              </h1>
+             
+              <p class = "giriş"> 
+                     Merhaba Naruto severler. Bu yazımda sizlere kopyacı ninja veya sharinganın Kakashisi ismiyle tanınan Hatake Kakashi'nin aslında ne kadar abartılan
+                     ve bulunduğu konuma aslında haketmeyerek geldiğini ve Uchiha Obito'nun ise Kakashi'nin bulunduğu ün ve sevinirlilk seviyesini haketmesine rağmen neden
+                     o seviyede olamadığını anlatacağım ve bu konular üzerinden hatalı naruto fanlarını eleştireceğim. Bakacağımız konuları 4 ana başlık altında topladım.
+                     Ayreten bu başlıkların içlerine girip Kakashi'yi daha da hakettiği gibi daha da aşağıya çekebilmek ve Obito'yu  çıkarabilmek için ayrıntılara uzanan
+                     alt başlıklar ekledim. Sırasıyla ilerleyerek Hatake Kakashi'nin aslında senaristin köpeği olduğunu inceleyeceğiz.
+                     Hadi başlayalım.     
+              </p>
+               <div class="anavealtbasliklardivi">
+              <h2 class="ilkbaslik">
+               Kakashi bu konuma nasıl geldi ?
+               
+              </h2>
+
+              <div class= "ilkdiv">
+              
+                      <h4 style = "margin-top:1px;">
+              Kakashi'nin çocukluğu ve yeteneği.
+       </h4>
+       <h4 style = "margin-top:1px;">
+              
+              Kakashi hangi karakterlerden güçsüz olsada güçlü gibi anıldı ?
+       </h4>
+       <h4 style = "margin-top:1px;">
+              Kakashi neden fanlarca olduğundan güçlü olarak kabul gördü ?
+       </h4>
+      
+              </div>
+      
+     
+              <div class= "ikincidiv">
+                    
+                     <h2  class="ikincibaslik" style="margin-bottom:8px ; ">
+               Obito neden hakettiği yerde değildir ?       
+              </h2>
+                     
+              
+       <h4 style = "margin-top:1px;">
+              Obito'nun Madara'dan önceki hayatı.
+       </h4>
+       <h4 style = "margin-top:1px;">
+              Obito'nun sharinganı Kakashi'ye hediye edişi.
+       </h4>
+       <h4 style = "margin-top:1px;">
+              DMS formunun Kakashi'de ortaya çıkması.
+       </h4>
+       </div>
+
+
+                <h2 class = "ucuncu">
+               Obito var olmasa kakashi nerede olurdu ?     
+              </h2>
+
+              
+              
+<div class="üçüncüdiv">
+        <h2  class = "dorduncu" style = "margin-bottom:8px;">
+               Fanların hatalı yorumu      
+              </h2>
+                
+        <h4 class="birincih4" style = "margin-top:1px;">
+                    Obito hiç olmasaydı ? 
+        </h4>   
+          
+       <h4 class="q" style = "margin-top:1px;">
+              Obito; kakashiyle çocuklukta, gençlikte, yetişkinlikte ciddi bir şekilde savaşsaydı ?
+       </h4>
+
+</div>
+    
+      
+       
+
+              </div>
+
+              <h3 class= "as" style= "color: white;">
+                     4 ana başlığımız bunlardı. Ayreten şunları söylemem gerekiyor. 
+                     Kakashi'nin bu konuma gelmesinde en önemli şeyler sırasıyla birlikte 
+                     Obito'dan aldığı sharingan, Kakashinin çocukluğundaki yeteneği ve becerileri, 
+                     fanların karakterleri değerlendirirken rasyonel davranmayıp duygusal davranmalarıdır.
+                     Biz şimdi sıraya uyup öncelikle Kakashi'nin bu konuma nasıl geldiğini inceleyelim.
+
+                    
+
+              </h3>
+              <h3 style = "color: white;">
+                     Kakashi'nin çocukluğu ve yeteneği.
+              </h3>
+
+              <p style="font-size:12px; font-family: 'Martian Mono', monospace;">
+              Tam adıyla Hatake Kakashi, Naruto serisinde Konoha köyünün en yetenekli shinobilerinden biri olarak tanıtılır.
+              Naruto'nun babası,Konoha'nın 4. Hokage'si, Minato Namikaze'nin öğrencisidir. Minato, bir jonin iken Kakashi,
+              Obito ve ayreten çok önemli bir karakter olan Rin Nohara ile birlikte takım 7'yi oluştururlar. Kakashi, 
+              genç yaşta büyük bir yetenek sergilemiş ve birçok zorlu görevi başarıyla tamamlamıştır. Akademide gösterdiği gerçekten fazlasıyla
+              üstün performans ile dikkat çekmiştir. Evet bir anda konu sanki tersine döndü değil mi ? Kakashi'nin yetenekli olduğunu
+              söyledim. Ama şimdi derinlemesine bakalım. Kakashi, bir gün savaşta Obito'nun yaralanması sonucu sharinganını ona hediye etmesi
+              ona ilk başta hız, refleks ve algılama yetenekleri kazandıran diğer teknikleri sadece bakarak kopyalamasını sağlayan sharinganını kazandı.
+              Ve bu bunla bitmeyecek bu sefer yine Obito sayesinde ilerde zaman-mekanı bükme yeteneği kazandıran Mangekyo Sharingan'ı elde edecekti.
+              Çocukluğa geri dönersek Kakashi çocukluk döneminde ortalama üstü bir yeteneğe sahip olması sebebiyle direkt fanların aklına kazındı ve
+              şu düşünce doğdu: "Kakashi çocukkende çok yetenekliydi, demekki ileride çok daha güçlü olacak." Ama işin aslı öyle değil. Kakashi'nin
+              yetenekli olduğu doğru ama bu yetenek aslında çocukluk döneminde etkiliydi. 
+              </p>
+              <h3 style = "color: white;">
+                     Kakashi hangi karakterlerden güçsüz olsada güçlü gibi anıldı ?
+              </h3>
+              <p style="font-size:12px; font-family: 'Martian Mono', monospace;">
+              Kakashi farklı düşmanlarca defalarca karşıya geldi bunlar arasında özellikle işime yarayacak olanlar Orochimaru, Deidara , Pain.
+              Orochimaru ile olan karşılaşmasında Kakashi'nin gücü oldukça sınırlıydı. Orochimaru ile farklı zamanlarda karşılaşan Kakashi'nin
+              Orochimaru tarafından alaya alınıp sadece birkaç saniyede hezimete uğratıldığını biliyoruz. İşin daha güzel olan kısmı Orochimaru'nun eski bir
+              akatsuki üyesi olması çünkü akatsukinin lideri Obito'dur. Yani Obito, Kakashi'yi defalarca yenen Orochimaru'nun yöneticisidir.
+              Deidara ile olan karşılaşmada aslında Kakashi'nin kaybettiğini söyleyemeyiz fakat Kakashi'nin yanında savaşmak için Naruto vardı.
+              Zaten Naruto'da tek başına yeterli olmadı aslında. Savaşın sonlarına doğru Kakashi, Obito sayesinde elde ettiği
+              Mangekyo Sharingan'ı kullanarak Deidara'yı alt etmeye çalıştı.Fakat sharinganı Obito gibi
+              ustalıkla kullanamadığından yalnızca Deiadara'nın kolunu koparabildi.Yani Obito olmasaydı Kakashi Deidara'yı öldürmeyi bırak kolunu bile
+              koparamayacaktı.Ve aynı Ororchimaru kısmında dediğim gibi Deidara'da 
+              akatsuki üyesiydi ve o da Obito'nun altında çalışıyordu.
+               Pain ile olan karşılaşmada ise Kakashi'nin gücü tamamen yetersiz kaldı. Kendi ölümün pençesinden tekrardan Obito'nun mangekyou sharinganı
+               ile kurtardı. Yani Obito olmasaydı Kakashi Pain tarafından öldürülücekti. Yinede ağır ama çok ağır bir hezimete uğradı. Ve evet Pain'de tahmin
+               ettiğiniz gibi akatsuki üyesiydi ve o da Obito'nun altında çalışıyordu. Ama işte günün sonunda herhangi bir Kakashi
+                     hayranı bu karakterlerin hepsinden Kakashi'nin daha güçlü olduğunu iddia edebilir.
+                     
+       </p>
+       <h3 style = "color: white;">
+              Kakashi neden fanlarca olduğundan güçlü olarak kabul gördü ?
+       </h3>
+       <p style="font-size:12px;font-family: 'Martian Mono', monospace;"> 
+              Kakashi'nin fanlarca olduğundan güçlü olarak kabul görmesinin birkaç sebebi var.
+              Birincisi Kakashi'nin çocukluk döneminde gösterdiği üstün performans ve yeteneklerdir. Bu yetenekler
+              fanların Kakashi'yi güçlü bir karakter olarak görmesine neden oldu. İkincisi Kakashi'nin
+              sahip olduğu sharingan ve mangekyou sharingan'dır. Sharingan, Kakashi'ye birçok avantaj sağladı.
+              Özellikle Mangekyou Sharingan, Kakashi'ye zaman-mekan bükme özelliği sağladı. Ve kopyalama yeteneği ile
+              birçok jutsu'yu kullanabilme yeteneği kazandırdı. FAKAT işin asıl kısmına gelirsek eklenmesi gerken şeyler çok fazla bunları
+              şöyle sıralayabiliriz:
+              </p>   
+              <ul>
+                     <li style="font-size:12px;font-family: 'Martian Mono', monospace; color:white;">
+Kakashi'nin yeteneğinin ortalama üstü olsa da bu yetenek seviyesindeki veya daha üstteki birçok karakter Kakashi'nin belki yarısı kadar konuşulmadı.
+
+                     </li>
+                     <li style="font-size:12px;font-family: 'Martian Mono', monospace; color:white;">
+Kakashi, o sharinganı bir Uchiha olmadan veya onu zorla elde etmeye çalışmadan hediye üzere aldı ve deidara'ya karşı dayandı ve Pain'e karşı ölmemek için kullandı.                            
+                     </li>
+
+                     <li style="font-size:12px;font-family: 'Martian Mono', monospace; color:white;"  >
+Yine aynı şekilde o sharingan sayesinde çokça jutsu'yu hiç emek harcamadan kopyaladı ve kullandı. Yani Kakashi'nin gücü büyük oranda Obito'nun hediyesine bağlıydı.
+                     </li>
+
+              </ul>
+              <h3 style = "color: white;">
+                     Obito neden hakettiği yerde değildir ?
+              </h3>
+              <p style="font-family: 'Martian Mono', monospace;">
+                     
+                <h3 style = "color: white;">
+                     Obito'nun Madara'dan önceki hayatı.
+              </h3>
+              <p style= "font-size:12px; font-family: 'Martian Mono', monospace;">
+                     Obito, Kakashi ile aynı yaştayken onun aksine yetenekli değildi. Daha sharinganını bile açmamıştı.
+                     Ancak Obito, azmi ve kararlılığı sayesinde zamanla güçlendi. Madara dönemine gelmeden önce gerçekten
+                     Kakashi kadar güçlü değildi. Evet bu bir gerçek. Ama bu bir sorun olmamalı iken fanlar durumu böyle 
+                     kabul etmedi genel olarak ve Obit'un Kakashi'den zayıf olduğunu düşündüler. 
+                     
+              </p>
+              <h3 style = "color: white;">
+                     Obito'nun sharinganı Kakashi'ye hediye edişi.
+              </h3>
+              <p style= "font-size:12px; font-family: 'Martian Mono', monospace;">
+                     Obito, Madara ile karşılaşmadan önceki son savaşında ağır yaralandı ve neredeyse ölmek üzereydi.
+                     Bundan yakın zaman kakashi akademiden mezun olmuşu ve Obito diğer üyeler ve kaptan Minato aksine ona
+                     hediye almamıştı. Obito ise bu duruma çok üzülmüştü ve Kakashi'ye ölmeden önce bir hediye vermek istedi.
+                     Obito, Kakashi'ye sharinganını hediye ettiğinde, Kakashi'nin yetenekleri önemli ölçüde arttı. Fakat asıl kötü kısım
+                     ise kendi güçlerinin oldukça azalması oldu. Mangekyou sharinganından gelen kamui yeteneği sayesinde Obito,
+                     neredeyse dokunulmazdı ama diğer gözü de olsaydı hem ham hız ve güç olarak çok daha önde olacaktı hemde
+                     kamui yeteneğini çok daha etkin kullanabilecekti. Hem savunma hemde saldırı amaçlı kullanabilecekti. Ama ne yazıkki
+                     Kakashi'ye hediye ettiği göz yüzünden bu gücünden mahrum kaldı. Buna rağmen Obito çok ürkütücüydü.
+                     14 yaşında ilk mangekyou sharinganını uyandırdığında tek başına ANBU üyelerinden oluşan bir orduyu tek başına 
+                     alt etti. Kakashi ise bir ANBU üyesiydi. Bence gayet açık her şey. Birisi ANBU içindeki bir adet insan
+                     diğeri ise ANBU'yu tek başına alt eden bir insandı. Ama işte yinede ne zaman ne yaparsanız yapın. Bir maskeniz,
+                     havalı bir saçınız ve arkadaşınızdan size bağışlanan bir gözünüz yoksa fanlar sizi her zaman daha güçsüz görürler.
+              </p>
+              <h3 style = "color: white;">
+                     DMS formunun Kakashi'de ortaya çıkması.
+              </h3>
+              <p style="font-size:12px; font-family: 'Martian Mono', monospace;">
+                     Beni en çok üzen kısım burası açıkçası. Bildiğiniz üzere Susanoo'nun oluşumu tamamıyla 2 adet mangekyou sharingan'a bağlıdır.
+                     Obito, gözünü sharinganını Kakashi'ye verdiği için onu hiç kullanamadı. 
+                     Obito ise yapacağını yaptı ve en son sahnede diğer gözünüde Kakashiye verdi. Ve DMS dediğimiz (Double Mangekyou Sharingan)
+                     forma kavuştu. Ve zaten Obito'nun gözleri aşırı güçlüydü. Kamui yeteneklerinin ikisi ve Susanoo birleşine Kakashi
+                     inanılmaz bir güç kazandı. Ve DMS ortaya çıktığı sahnede çok güçlü bir karakter olan Kaguya'ya hasar vermeyi başardığı
+                     için fanlar tarafından gücü olduğundan çok daha fazla abartıldı.
+
+                     </p>   
+
+                     <h3 style = "color: white;">
+                     Obito var olmasa kakashi nerede olurdu ?
+              </h3>
+              <p style="font-size:12px; font-family: 'Martian Mono', monospace;">
+                     Benim anlatmayı en sevdiğim kısım burası. Obito olmasaydı Kakashi'nin nasıl bir konumda olacağını düşünmek ve
+                     tahmin etmek çok basit, bu lanet kopyacı artık hiçbir jutsuyu kopyalayamayacaktı. Çünkü sharinganı olmayacaktı.
+                     Genel tepki süresi, hızı ve gücü ileriye yönelik görüş gücü olmayacaktı. Belki de daha ilk ciddi savaşı olan
+                     Zabuza'ya karşı onun su tekniğini kopyalayamadığından ve genel gücü daha az olacağından ona hızlı bir veda edecektik.
+                     Ama Obito kendisini buff'ladığından beri çoktan yıllar geçmişti. Kısaca Obito olmasa Kakashi ya Zabuza'ya karşı 
+                     ölürdü ya da devamında Pain tarafından, Deaidara tarafından, Itachi tarafından, Kaguya tarafından öldürülebilirdi.
+                     Kim tarafından bilmem ama bu seriyi bitirmesi imkansız olurdu. Pekala ama burda iki tarz durum var Obito'nun
+                     varlığı adına aslında birisi zaten burada konuştuğum Obito diye birinin hiç olmamış olması ve burada Kakashi
+                     cidden bence büyük sorunlar çekiyor. Peki ya Obito, farklı zaman dilimlerinde Kakashi'ye düşman bir shinobi
+                     olarak yer alsaydı ne olurdu?
+                     </p>
+
+                     <h3 style= "color: white">
+                            Obito; kakashiyle çocuklukta, gençlikte, yetişkinlikte ciddi bir şekilde savaşsaydı ?
+
+                             
+                     </h3>
+                     <p style=  "font-size:12px; font-family: 'Martian Mono', monospace;">
+                            Yazının en ilgi çekici olmayan kısmı çocukluk kısmı kuşku yok evet bu konumda Kakashi'nin galibiyeti tartışmasız
+                            uzatmaya gerek yok ileride Obito olmadığından güçsüzlük çekecek olan Kakashi, bu senaryoda kendi topuğuna sıkardı
+                            obito'yu öldürerek. Eğer gençliklerinde karşılaşsalardı, kendi vücudunu uzay-zamana ışınlayabilen Obito'nun yanında
+                            Kakashi, ancak kendince göğsüne bir kunai gelince henge kullanır birkaç gölge klon jutsusu kullandıktan sonra ise 
+                            mağlup olurdu ki biz zaten genç Obito'nun, Naruto'nun babası Minato ile nefes bir kapışma ortaya koyduğunu biliyoruz.
+                            Bunu gelişimini tamamlamadan önce dokuz kuyruğu aynı anda kontrol etmeye çalışırken yaptı. Aynı görev Kakashi'nin
+                            olsaydı muhtemelen 1 savaşta 1 kereden fazla ölmeyi başararak gerçeklik sınırlarını aşan bir becereiksizlik ortaya koyardı.
+                            Yetişkin olarak karşılaşsalardı eğer aynı gençlikte yaşananın pek bir farklı versiyonunu görmezdik ama bu sefer Obito'da
+                            rinnegan bulunabilirdi bu da zaten Kakashi için ekstra kötü bir durum. Tabi ben bu durumları tek göz Obito için anlattım.
+                            Eğer baştan çift EMS için konuşuyor olsaydık Obito hem zamanında Minato'yu hem de Kakashi'yi çok daha basitçe alt edebilirdi.
+                            Sonuçtan şunu rahat çıkarabiliriz: Obito olmasa Kakashi ortalama bir shinobi, Obito düşman olsa Kakashi ölü bir shinobi olurdu.
+
+
+                     </p>
+
+                
+
+                </div>
+                     
+                <script>
+    const iniscikis = document.getElementById("ozelarkaplan");
+    
+    window.addEventListener("scroll", function(){
+        const scrollY = window.scrollY;
+        let inismiktari = 220;
+        let opaklik = (scrollY / inismiktari) + 0.3;
+        if(opaklik > 1){
+            opaklik = 1;
+        }
+        iniscikis.style.opacity = opaklik;
+    });
+
+    
+    document.getElementById("yazar").onclick = function(){
+        window.open("ben.html", "_blank");
+    }
+    document.getElementById("other").onclick= function(){
+        window.open("ilkgiriş.html", "_blank");
+    }
+
+    
+    document.getElementById("lang").addEventListener("change", function(){
+        const selectedValue = this.value; // Seçilen değeri al
+
+        if(selectedValue === "en"){
+            window.location.href = "ingilizceobito.html";
+        } 
+        
+        
+    });
+    document.getElementById("lang").addEventListener("change", function(){
+        const selectedValue = this.value; // Seçilen değeri al
+
+        if(selectedValue === "tr"){
+            window.location.href = "ingilizceobito.html";
+        }
+       });
+</script>
+
+              
+       
+       </body>       
+</html>
